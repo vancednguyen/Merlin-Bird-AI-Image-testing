@@ -4,5 +4,7 @@ This script gets test case details from an excel sheet created by Jerry Gao AI t
 Requirements:
 An Android phone that has developer mode activated
 Appium 3.x (UiAutomator2 driver). 
-
+How the app works
 <img width="1168" height="689" alt="image" src="https://github.com/user-attachments/assets/294833e3-a6bb-49d4-b3bf-4d6ab0f15d21" />
+
+The console is show the results at the end.
